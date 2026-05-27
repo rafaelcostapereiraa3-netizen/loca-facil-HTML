@@ -1,0 +1,136 @@
+ @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+
+body{
+   
+
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;.
+    height: 100vh;
+    margin: 0;
+
+}
+    /*Container Principal do Card*/
+.card-carrossel{
+    background-color: #ffffff;
+    border-radius: 20px;/*Conto arredondado*/
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    width: 360px;
+    padding: 24px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Área da Imagem */
+.card-imagem{
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.card-imagem img{
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Conteúdo Textual */
+.card-conteudo {
+  width: 100%;
+}
+
+.categoria{
+    font-size: 28px;
+    font-weight: 800;
+    color: #0c3357; /* Azul escuro idêntico */
+    margin: 0 0 16px 0;
+}
+/* Bloco de Detalhes (Retirada, Diárias, etc) */
+.detalhes {
+  margin-bottom: 24px;
+}
+
+.detalhes p {
+  font-size: 14px;
+  color: #0c3357;
+  margin: 6px 0;
+  font-weight: 400;
+}
+
+
+.detalhes p span{
+    font-weight: 600; /* Destaca as informações variáveis */
+}
+
+/*carrossel acima Ford Ranger Storm*/
+
+
+body{
+   
+
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;.
+    height: 100vh;
+    margin: 0;
+
+}
+    /*Container Principal do Card*/
+.card-carrossel{
+    background-color: #ffffff;
+    border-radius: 20px;/*Conto arredondado*/
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    width: 360px;
+    padding: 24px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Área da Imagem */
+/* .card-imagem{
+    width: 100%;
+    margin-bottom: 20px;
+} */
+
+.card-imagem img{
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Conteúdo Textual */
+.card-conteudo {
+  width: 100%;
+}
+
+.categoria{
+    font-size: 28px;
+    font-weight: 800;
+    color: #0c3357; /* Azul escuro idêntico */
+    margin: 0 0 16px 0;
+}
+/* Bloco de Detalhes (Retirada, Diárias, etc) */
+.detalhes {
+  margin-bottom: 24px;
+}
+
+.detalhes p {
+  font-size: 14px;
+  color: #0c3357;
+  margin: 6px 0;
+  font-weight: 400;
+}
+
+
+.detalhes p span{
+    font-weight: 600; /* Destaca as informações variáveis */
+}
